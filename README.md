@@ -6,7 +6,8 @@ On Christmas Eve a grumpy snow goblin called Humbug steals the Christmas Cheer a
 The boys get pulled inside: find the Christmas Star in every world, jump into the next globe, and beat Humbug.
 
 **Levels (pick them from the Advent Calendar):** Granny's Living Room, Gingerbread Town, The Frozen Lake, The Sledging Run,
-The Toy Factory, The Snitch Elf Library, The Upside-Down Globe, The Chimney Climb, The North Pole Workshop, Humbug's Sleigh.
+The Toy Factory, The Snitch Elf Library, The Upside-Down Globe, The Chimney Climb, The Giant Snowball, The Dark Forest,
+The North Pole Workshop, Humbug's Sleigh.
 
 **Controls:** arrows/WASD move, Space jumps (twice for a double jump), X throws a snowball (hold Up to throw high;
 in the Upside-Down Globe X shakes the globe and flips gravity). Two players: P1 arrows + Enter/Shift, P2 WASD + Space/E.
