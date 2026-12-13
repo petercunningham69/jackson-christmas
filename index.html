@@ -361,9 +361,9 @@ function build(w,fn){
 }
 /* legend: # solid  = ledge  t tree branch (ledge)  H ladder  ^ holly  w hanging icicles  T pop-up icicles  C cracking ice  < > snow cannons  J gumdrop spring
    m sideways sleigh  v up-down sleigh  r candy-cane swing  i falling icicle/soot  A swinging bauble  F snow blower  Q present block  U pushable present  k l conveyor belts (left/right)
-   o present  * golden bell  h mince pie  R Christmas star  W sled  S sprout  B humbat  M nutcracker  G snow spirit  N snowman  c Uncle Peter's cat  e snitch elf  K checkpoint candle  E snow globe exit  X the Christmas Cheer  Z Humbug */
+   o present  * golden bell  h mince pie  R Christmas star  W sled  S sprout  B humbat  M nutcracker  G snow spirit  N snowman  c Mrs Claus's cat  e snitch elf  K checkpoint candle  E snow globe exit  X the Christmas Cheer  Z Humbug */
 const LEVELS=[
-{name:"UNCLE PETER'S LIVING ROOM",w:140,tile:'wood',bg:'room',indoor:true,root:196,
+{name:"MRS CLAUS'S LIVING ROOM",w:140,tile:'wood',bg:'room',indoor:true,root:196,
  tip:'FIND THE STAR, THEN THE SNOW GLOBE!',
  hints:[[5,'THE STAR IS ON TOP OF THE CHRISTMAS TREE!'],[52,'PRESS {ACT} TO THROW A SNOWBALL!'],[64,'PRESS UP TO CLIMB THE LADDER'],[108,'THE SNOW GLOBES ARE ON THE MANTELPIECE!']],
  pal:{sky:['#2a1418','#6a2a2a','#2a1410'],far:'#5a2226',mid:'#3e1a1c',midHi:'#7a3a30',near:'#2a1212',nearHi:'#4a2420',stone:'#8a5a34',stoneD:'#5a3820',stoneL:'#c08a50',deep:'#3a2414',moss:'#c02a2a',shaft:'255,200,140',fg:'#120606',gem:'#ffd24a'},
@@ -1214,7 +1214,7 @@ function enemySprite(g,e){
   const o=e.dir>0?1:0;R('#1a1a24',x+3+o,y+2,1,1);R('#1a1a24',x+6+o,y+2,1,1);R('#ff8a2a',e.dir>0?x+7:x,y+3,4,1);R('#c8321e',x+1,y+6,9,2);R('#c8321e',e.dir>0?x+1:x+8,y+8,2,3);
   R('#1a1a24',x+5,y+9,1,1);R('#1a1a24',x+5,y+12,1,1);
   const ax=e.dir>0?x+10:x-3;if(e.thr>0){R('#6a4a2a',ax,y+1,1,6);R('#6a4a2a',ax+(e.dir>0?1:-1),y,1,1);R('#ffffff',ax-1,y-3,3,3)}else{R('#6a4a2a',ax,y+8,3,1);R('#6a4a2a',ax+(e.dir>0?2:0),y+6,1,2)}}
- else if(e.t==='c'){ // Uncle Peter's cat
+ else if(e.t==='c'){ // Mrs Claus's cat
   g.save();g.translate(x+7,y);g.scale(e.dir,1);
   R('#7a7a86',-6,2,11,5);R('#9a9aa6',-6,2,11,1);R('#5a5a66',-4,3,2,3);R('#5a5a66',0,3,2,3);R('#7a7a86',4,-1,5,5);R('#7a7a86',4,-3,2,2);R('#7a7a86',7,-3,2,2);R('#ffb0c0',5,-2,1,1);
   R('#7aff7a',6,0,1,1);R('#7aff7a',8,0,1,1);R('#ffb0c0',8,2,1,1);R('#e02a2a',4,3,5,1);R('#ffd24a',6,4,1,1);
@@ -1384,7 +1384,7 @@ function render(){
  }
 }
 const STORY=[
- ["IT'S CHRISTMAS EVE AT UNCLE PETER'S HOUSE...","","A GRUMPY LITTLE SNOW GOBLIN CALLED HUMBUG","HAS STOLEN ALL THE CHRISTMAS CHEER","AND HIDDEN IT INSIDE UNCLE PETER'S SNOW GLOBES!"],
+ ["IT'S CHRISTMAS EVE AT MRS CLAUS'S COTTAGE...","","A GRUMPY LITTLE SNOW GOBLIN CALLED HUMBUG","HAS STOLEN ALL THE CHRISTMAS CHEER","AND HIDDEN IT INSIDE MRS CLAUS'S SNOW GLOBES!"],
  ["JACKSON AND HARRISON PRESS THEIR NOSES","TO THE GLASS... AND WHOOSH! IN THEY GO!","","FIND THE CHRISTMAS STAR IN EVERY WORLD,","THEN JUMP INTO THE NEXT SNOW GLOBE.","SAVE CHRISTMAS BEFORE MORNING!"]];
 function logoWord(g,w,x,y){text(g,w,x+2,y+2,'#0e4a22',5);text(g,w,x,y,'#e02a2a',5);g.save();g.beginPath();g.rect(x-2,y+10,320,5);g.clip();text(g,w,x,y,'#ff7a6a',5);g.restore();g.save();g.beginPath();g.rect(x-2,y-1,320,5);g.clip();text(g,w,x,y,'#ffffff',5);g.restore()}
 function drawTitle(g){
